@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b12">
+  <meta name="description" content="Art And Gaming God — gaming, digital art, edits and creative experiments.">
+  <title>Art And Gaming God | Official</title>
+  <style>
+    :root{--bg:#070b12;--panel:#0d1522;--panel2:#101d2d;--text:#f2f6ff;--muted:#9aa9bd;--blue:#36a7ff;--cyan:#73e2ff;--line:rgba(145,190,230,.16);--silver:#dce7f5}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 80% 0%,#102a46 0,transparent 34%),radial-gradient(ellipse at 0% 45%,#101d31 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;overflow-x:hidden}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1140px,92%);margin:auto}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(7,11,18,.82);backdrop-filter:blur(16px)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.09em}.mark{width:39px;height:39px;border:1px solid #6ecbff;border-radius:12px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#173c5d,#08111e);box-shadow:0 0 24px #1689dc44;font-size:13px}
+    nav{display:flex;gap:26px;color:var(--muted);font-size:13px;font-weight:700} nav a:hover{color:var(--cyan)} .menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:9px}
+    .hero{min-height:660px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:80px 0 70px;position:relative}
+    .eyebrow{color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:.28em;text-transform:uppercase}.hero h1{font-size:clamp(46px,7vw,88px);line-height:.94;letter-spacing:-.065em;margin:20px 0}.hero h1 span{display:block;background:linear-gradient(100deg,#fff 15%,#a8dfff 52%,#4aaeff);background-clip:text;color:transparent}
+    .lead{color:var(--muted);font-size:17px;line-height:1.8;max-width:560px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:10px;font-weight:850;font-size:13px;letter-spacing:.03em;border:1px solid var(--line);transition:.25s}.primary{background:linear-gradient(110deg,#1689e8,#54c9ff);color:#04101d;border:0;box-shadow:0 10px 35px #1689e844}.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}.secondary{background:#ffffff08}
+    .hero-art{height:430px;position:relative;display:grid;place-items:center;isolation:isolate}.orbit{position:absolute;width:350px;height:350px;border:1px solid #51baff45;border-radius:50%;box-shadow:0 0 80px #178de51a,inset 0 0 60px #178de51a;animation:spin 24s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #8cddff55;border-radius:50%;inset:25px;transform:rotateX(68deg) rotateY(22deg)}.orbit:after{inset:55px;transform:rotateX(68deg) rotateY(-35deg)}
+    .core{width:230px;height:230px;border-radius:36px;display:grid;place-items:center;background:linear-gradient(145deg,#1b3e5c,#0b1421 60%);border:1px solid #8bdcff8c;box-shadow:0 0 80px #168de855,inset 0 0 40px #62caff22;transform:rotate(-8deg);position:relative}
+    .core strong{font-size:67px;letter-spacing:-.12em;text-shadow:0 0 25px #5ccaffaa}.core small{position:absolute;bottom:32px;font-size:10px;letter-spacing:.25em;color:#b7dff7}
+    .spark{position:absolute;width:7px;height:7px;border-radius:50%;background:#a8e8ff;box-shadow:0 0 18px 5px #39aaff;animation:float 4s ease-in-out infinite}.s1{top:20%;left:18%}.s2{right:9%;top:30%;animation-delay:1s}.s3{bottom:14%;left:25%;animation-delay:2s}.s4{bottom:20%;right:15%;animation-delay:1.5s}
+    @keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-18px) scale(1.4);opacity:.55}}
+    section{padding:82px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-head h2{font-size:clamp(28px,4vw,43px);letter-spacing:-.04em;margin:8px 0}.section-head p{color:var(--muted);max-width:450px;line-height:1.6;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#101c2b,#0a111c);border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#4ebaff77}.thumb{height:175px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#1d6aa0,#101c2b 48%,#080d15);font-size:48px;color:#d7f2ff;text-shadow:0 0 25px #4cbcff}.card:nth-child(2) .thumb{background:radial-gradient(circle at 50% 45%,#4c397e,#15172b 50%,#090d17)}.card:nth-child(3) .thumb{background:radial-gradient(circle at 50% 45%,#245d57,#10211f 50%,#080d15)}.card-body{padding:20px}.tag{font-size:10px;color:var(--cyan);font-weight:900;letter-spacing:.18em;text-transform:uppercase}.card h3{margin:9px 0 7px}.card p{color:var(--muted);font-size:13px;line-height:1.65;margin:0}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center}.about-box{padding:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#10243a,#0b111c)}.about-box .big{font-size:60px;font-weight:950;letter-spacing:-.1em;color:#bceaff}.about p{color:var(--muted);line-height:1.85}.pill-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid var(--line);padding:8px 12px;border-radius:99px;color:#c4d6e9;font-size:11px}
+    .cta{border:1px solid #48b5ff55;border-radius:22px;padding:45px;background:radial-gradient(ellipse at 90% 0%,#16456b 0,transparent 48%),linear-gradient(120deg,#101c2b,#0a111b);display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font-size:clamp(26px,4vw,42px);margin:8px 0}.cta p{color:var(--muted);margin:0;line-height:1.7}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:65px}.hero-art{height:330px;grid-row:1}.orbit{width:270px;height:270px}.core{width:180px;height:180px}.core strong{font-size:54px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){nav{display:none;position:absolute;top:75px;left:0;right:0;padding:20px 4%;background:#0a111c;border-bottom:1px solid var(--line);flex-direction:column}.nav-open nav{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.hero{min-height:auto}.hero-art{height:290px}.section-head{display:block}.section-head p{margin-top:12px}.cta{padding:28px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between">
+    <a class="brand" href="#home"><span class="mark">AAGG</span><span>ART AND GAMING GOD</span></a>
+    <button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+    <nav id="nav"><a href="#home">HOME</a><a href="#videos">VIDEOS</a><a href="#art">ART & PROJECTS</a><a href="#about">ABOUT</a><a href="#connect">CONNECT</a></nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">Gaming • Art • Creativity</div>
+        <h1>PLAY BOLD.<span>CREATE MORE.</span></h1>
+        <p class="lead">Welcome to Art And Gaming God — a place for gaming moments, creative experiments, digital art and content made with passion.</p>
+        <div class="actions"><a class="btn primary" href="https://www.youtube.com/@official_art_and_gaming_god" target="_blank" rel="noopener">▶ VISIT YOUTUBE</a><a class="btn secondary" href="#videos">EXPLORE THE CHANNEL ↓</a></div>
+      </div>
+      <div class="hero-art" aria-label="AAGG abstract animated emblem">
+        <div class="orbit"></div><div class="core"><strong>AAGG</strong><small>ART • GAMING • GOD</small></div>
+        <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><i class="spark s4"></i>
+      </div>
+    </section>
+    <section id="videos">
+      <div class="section-head"><div><div class="eyebrow">Featured content</div><h2>THE CHANNEL</h2></div><p>Gaming videos, highlights and creative uploads. Replace these sample cards with your real YouTube videos whenever you're ready.</p></div>
+      <div class="grid">
+        <article class="card"><div class="thumb">⚔</div><div class="card-body"><div class="tag">Gaming</div><h3>Gaming Highlights</h3><p>Epic moments, gameplay and memorable challenges.</p></div></article>
+        <article class="card"><div class="thumb">✦</div><div class="card-body"><div class="tag">Edits & Shorts</div><h3>Quick Entertainment</h3><p>Short-form edits, reactions and entertaining clips.</p></div></article>
+        <article class="card"><div class="thumb">◈</div><div class="card-body"><div class="tag">Creative</div><h3>Experiments & Builds</h3><p>Creative projects, visual ideas and things worth exploring.</p></div></article>
+      </div>
+    </section>
+    <section id="art">
+      <div class="section-head"><div><div class="eyebrow">Beyond the game</div><h2>ART & PROJECTS</h2></div><p>A space for wallpapers, designs, experiments and future creative work.</p></div>
+      <div class="grid">
+        <article class="card"><div class="thumb">✧</div><div class="card-body"><div class="tag">Digital art</div><h3>Wallpaper Gallery</h3><p>Showcase your original wallpapers and artwork here.</p></div></article>
+        <article class="card"><div class="thumb">⌘</div><div class="card-body"><div class="tag">Experiments</div><h3>Motion & Animation</h3><p>Logo reveals, motion graphics and animation experiments.</p></div></article>
+        <article class="card"><div class="thumb">◉</div><div class="card-body"><div class="tag">Community</div><h3>Future Projects</h3><p>New ideas and projects from the AAGG creative universe.</p></div></article>
+      </div>
+    </section>
+    <section id="about">
+      <div class="about">
+        <div class="about-box"><div class="eyebrow">The identity</div><div class="big">AAGG</div><div style="color:#c1d8eb;letter-spacing:.18em;font-size:11px">ART AND GAMING GOD</div></div>
+        <div><div class="eyebrow">About the channel</div><h2 style="font-size:clamp(28px,4vw,43px);margin:10px 0">One channel. Many ways to create.</h2><p>Art And Gaming God brings together gaming and creativity. Explore the channel for gameplay, edits, visual experiments and digital art. This website is the home base for everything AAGG.</p><div class="pill-row"><span class="pill">GAMING</span><span class="pill">DIGITAL ART</span><span class="pill">ANIMATION</span><span class="pill">SHORTS</span></div></div>
+      </div>
+    </section>
+    <section id="connect">
+      <div class="cta"><div><div class="eyebrow">Join the journey</div><h2>STAY CONNECTED.</h2><p>Follow the channel and catch the next upload.</p></div><a class="btn primary" href="https://www.youtube.com/@official_art_and_gaming_god" target="_blank" rel="noopener">OPEN YOUTUBE ↗</a></div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> ART AND GAMING GOD</span><span>Designed for gaming, art and creativity.</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('menu').addEventListener('click',()=>document.body.classList.toggle('nav-open'));
+  document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('nav-open')));
+</script>
+</body>
+</html>
