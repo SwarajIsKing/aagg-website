@@ -23,7 +23,7 @@
     .spark{position:absolute;width:7px;height:7px;border-radius:50%;background:#a8e8ff;box-shadow:0 0 18px 5px #39aaff;animation:float 4s ease-in-out infinite}.s1{top:20%;left:18%}.s2{right:9%;top:30%;animation-delay:1s}.s3{bottom:14%;left:25%;animation-delay:2s}.s4{bottom:20%;right:15%;animation-delay:1.5s}
     @keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-18px) scale(1.4);opacity:.55}}
     section{padding:82px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-head h2{font-size:clamp(28px,4vw,43px);letter-spacing:-.04em;margin:8px 0}.section-head p{color:var(--muted);max-width:450px;line-height:1.6;margin:0}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#101c2b,#0a111c);border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#4ebaff77}.thumb{height:175px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#1d6aa0,#101c2b 48%,#080d15);font-size:48px;color:#d7f2ff;text-shadow:0 0 25px #4cbcff}.card:nth-child(2) .thumb{background:radial-gradient(circle at 50% 45%,#4c397e,#15172b 50%,#090d17)}.card:nth-child(3) .thumb{background:radial-gradient(circle at 50% 45%,#245d57,#10211f 50%,#080d15)}.card-body{padding:20px}.tag{font-size:10px;color:var(--cyan);font-weight:900;letter-spacing:.18em;text-transform:uppercase}.card h3{margin:9px 0 7px}.card p{color:var(--muted);font-size:13px;line-height:1.65;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#101c2b,#0a111c);border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#4ebaff77}.card-link{display:block;color:inherit;text-decoration:none}.card-link:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:17px}.watch-link{display:inline-block;margin-top:15px;color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:.08em}.thumb{height:175px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#1d6aa0,#101c2b 48%,#080d15);font-size:48px;color:#d7f2ff;text-shadow:0 0 25px #4cbcff}.card:nth-child(2) .thumb{background:radial-gradient(circle at 50% 45%,#4c397e,#15172b 50%,#090d17)}.card:nth-child(3) .thumb{background:radial-gradient(circle at 50% 45%,#245d57,#10211f 50%,#080d15)}.card-body{padding:20px}.tag{font-size:10px;color:var(--cyan);font-weight:900;letter-spacing:.18em;text-transform:uppercase}.card h3{margin:9px 0 7px}.card p{color:var(--muted);font-size:13px;line-height:1.65;margin:0}
     .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center}.about-box{padding:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#10243a,#0b111c)}.about-box .big{font-size:60px;font-weight:950;letter-spacing:-.1em;color:#bceaff}.about p{color:var(--muted);line-height:1.85}.pill-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid var(--line);padding:8px 12px;border-radius:99px;color:#c4d6e9;font-size:11px}
     .cta{border:1px solid #48b5ff55;border-radius:22px;padding:45px;background:radial-gradient(ellipse at 90% 0%,#16456b 0,transparent 48%),linear-gradient(120deg,#101c2b,#0a111b);display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font-size:clamp(26px,4vw,42px);margin:8px 0}.cta p{color:var(--muted);margin:0;line-height:1.7}
     footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
@@ -36,7 +36,7 @@
   <div class="wrap" style="display:flex;align-items:center;justify-content:space-between">
     <a class="brand" href="#home"><span class="mark">AAGG</span><span>ART AND GAMING GOD</span></a>
     <button class="menu" id="menu" aria-label="Toggle menu">☰</button>
-    <nav id="nav"><a href="#home">HOME</a><a href="#videos">VIDEOS</a><a href="#art">ART & PROJECTS</a><a href="#about">ABOUT</a><a href="#connect">CONNECT</a></nav>
+    <nav id="nav"><a href="#home">HOME</a><a href="#videos">VIDEOS</a><a href="#about">ABOUT</a><a href="#connect">CONNECT</a></nav>
   </div>
 </header>
 <main>
@@ -54,19 +54,11 @@
       </div>
     </section>
     <section id="videos">
-      <div class="section-head"><div><div class="eyebrow">Featured content</div><h2>THE CHANNEL</h2></div><p>Gaming videos, highlights and creative uploads. Replace these sample cards with your real YouTube videos whenever you're ready.</p></div>
+      <div class="section-head"><div><div class="eyebrow">Featured content</div><h2>THE CHANNEL</h2></div><p>Choose what you want to watch on the AAGG YouTube channel.</p></div>
       <div class="grid">
-        <article class="card"><div class="thumb">⚔</div><div class="card-body"><div class="tag">Gaming</div><h3>Gaming Highlights</h3><p>Epic moments, gameplay and memorable challenges.</p></div></article>
-        <article class="card"><div class="thumb">✦</div><div class="card-body"><div class="tag">Edits & Shorts</div><h3>Quick Entertainment</h3><p>Short-form edits, reactions and entertaining clips.</p></div></article>
-        <article class="card"><div class="thumb">◈</div><div class="card-body"><div class="tag">Creative</div><h3>Experiments & Builds</h3><p>Creative projects, visual ideas and things worth exploring.</p></div></article>
-      </div>
-    </section>
-    <section id="art">
-      <div class="section-head"><div><div class="eyebrow">Beyond the game</div><h2>ART & PROJECTS</h2></div><p>A space for wallpapers, designs, experiments and future creative work.</p></div>
-      <div class="grid">
-        <article class="card"><div class="thumb">✧</div><div class="card-body"><div class="tag">Digital art</div><h3>Wallpaper Gallery</h3><p>Showcase your original wallpapers and artwork here.</p></div></article>
-        <article class="card"><div class="thumb">⌘</div><div class="card-body"><div class="tag">Experiments</div><h3>Motion & Animation</h3><p>Logo reveals, motion graphics and animation experiments.</p></div></article>
-        <article class="card"><div class="thumb">◉</div><div class="card-body"><div class="tag">Community</div><h3>Future Projects</h3><p>New ideas and projects from the AAGG creative universe.</p></div></article>
+        <a class="card-link" href="https://www.youtube.com/@official_art_and_gaming_god/videos" target="_blank" rel="noopener"><article class="card"><div class="thumb">⚔</div><div class="card-body"><div class="tag">Gaming</div><h3>Gaming Highlights</h3><p>Gameplay, highlights and gaming uploads.</p><span class="watch-link">WATCH VIDEOS ↗</span></div></article></a>
+        <a class="card-link" href="https://www.youtube.com/@official_art_and_gaming_god/shorts" target="_blank" rel="noopener"><article class="card"><div class="thumb">✦</div><div class="card-body"><div class="tag">Edits & Shorts</div><h3>Quick Entertainment</h3><p>Short videos, edits and entertaining clips.</p><span class="watch-link">WATCH SHORTS ↗</span></div></article></a>
+        <a class="card-link" href="https://www.youtube.com/@official_art_and_gaming_god/videos" target="_blank" rel="noopener"><article class="card"><div class="thumb">◈</div><div class="card-body"><div class="tag">Creative</div><h3>Creative Videos</h3><p>Art, experiments and other creative uploads.</p><span class="watch-link">EXPLORE VIDEOS ↗</span></div></article></a>
       </div>
     </section>
     <section id="about">
